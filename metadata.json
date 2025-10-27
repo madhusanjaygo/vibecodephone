@@ -1,0 +1,5 @@
+{
+  "name": "Static Smartphone Frame",
+  "description": "A visually accurate, static representation of a modern smartphone's hardware frame, created using React and Tailwind CSS. This serves as the non-functional shell for future UI development.",
+  "requestFramePermissions": []
+}
